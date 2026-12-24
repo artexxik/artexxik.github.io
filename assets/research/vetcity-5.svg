@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="491" viewBox="0 0 1160 491" font-family="Times New Roman, Times, serif">
+<rect x="0" y="0" width="1160" height="491" fill="white" stroke="none" stroke-width=".7"/>
+<clipPath id="edge"><rect x="17" y="17" width="1126" height="457" rx="10"/></clipPath><g clip-path="url(#edge)">
+<rect x="17" y="17" width="527" height="57" fill="#263648" stroke="#d9dce0" stroke-width=".7"/>
+<text x="32" y="52.1" font-size="20" fill="white" font-weight="bold">Hypothesis</text>
+<rect x="544" y="17" width="275" height="57" fill="#263648" stroke="#d9dce0" stroke-width=".7"/>
+<text x="559" y="52.1" font-size="20" fill="white" font-weight="bold">Expected outcome</text>
+<rect x="819" y="17" width="324" height="57" fill="#263648" stroke="#d9dce0" stroke-width=".7"/>
+<text x="834" y="52.1" font-size="20" fill="white" font-weight="bold">How to test</text>
+<rect x="17" y="74" width="527" height="106" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="32" y="122.0" font-size="20" fill="#131d29">If Tima asks about symptoms and suggests a specialty,</text>
+<text x="32" y="145.2" font-size="20" fill="#131d29">owners will know sooner which vet to book.</text>
+<rect x="544" y="74" width="275" height="106" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="559" y="122.0" font-size="20" fill="#131d29">Less time spent choosing a</text>
+<text x="559" y="145.2" font-size="20" fill="#131d29">specialty.</text>
+<rect x="819" y="74" width="324" height="106" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="834" y="122.0" font-size="20" fill="#131d29">Measure decision time and check</text>
+<text x="834" y="145.2" font-size="20" fill="#131d29">that owners understand the advice.</text>
+<rect x="17" y="180" width="527" height="106" fill="#eef0f3" stroke="#d9dce0" stroke-width=".7"/>
+<text x="32" y="228.0" font-size="20" fill="#131d29">Showing specialty, experience and the next opening on</text>
+<text x="32" y="251.2" font-size="20" fill="#131d29">each vet’s card will make choosing and booking easier.</text>
+<rect x="544" y="180" width="275" height="106" fill="#eef0f3" stroke="#d9dce0" stroke-width=".7"/>
+<text x="559" y="239.6" font-size="20" fill="#131d29">Faster vet selection.</text>
+<rect x="819" y="180" width="324" height="106" fill="#eef0f3" stroke="#d9dce0" stroke-width=".7"/>
+<text x="834" y="216.4" font-size="20" fill="#131d29">Measure selection time and the</text>
+<text x="834" y="239.6" font-size="20" fill="#131d29">share of users who complete a</text>
+<text x="834" y="262.8" font-size="20" fill="#131d29">booking.</text>
+<rect x="17" y="286" width="527" height="106" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="32" y="334.0" font-size="20" fill="#131d29">Keeping documents and visits together in the pet’s record</text>
+<text x="32" y="357.2" font-size="20" fill="#131d29">will make it easier to find and share records with a new vet.</text>
+<rect x="544" y="286" width="275" height="106" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="559" y="334.0" font-size="20" fill="#131d29">Less time spent preparing</text>
+<text x="559" y="357.2" font-size="20" fill="#131d29">records.</text>
+<rect x="819" y="286" width="324" height="106" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="834" y="334.0" font-size="20" fill="#131d29">Measure success and time taken to</text>
+<text x="834" y="357.2" font-size="20" fill="#131d29">find and send a document.</text>
+<rect x="17" y="392" width="527" height="82" fill="#eef0f3" stroke="#d9dce0" stroke-width=".7"/>
+<text x="32" y="428.0" font-size="20" fill="#131d29">Reminders naming the pet, procedure and due date will help</text>
+<text x="32" y="451.2" font-size="20" fill="#131d29">owners keep up with preventive care.</text>
+<rect x="544" y="392" width="275" height="82" fill="#eef0f3" stroke="#d9dce0" stroke-width=".7"/>
+<text x="559" y="439.6" font-size="20" fill="#131d29">Fewer overdue procedures.</text>
+<rect x="819" y="392" width="324" height="82" fill="#eef0f3" stroke="#d9dce0" stroke-width=".7"/>
+<text x="834" y="428.0" font-size="20" fill="#131d29">Track the share marked complete</text>
+<text x="834" y="451.2" font-size="20" fill="#131d29">on time.</text>
+</g>
+</svg>

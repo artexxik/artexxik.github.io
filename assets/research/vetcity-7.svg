@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1032" font-family="Arial,sans-serif" viewBox="0 0 1160 1032"><defs><marker id="a" markerWidth="5" markerHeight="5" refX="5" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z" fill="#999"/></marker></defs>
+<rect x="0" y="0" width="1160" height="1032" fill="#e9e9e9"/>
+<rect x="7" y="1" width="342" height="24" fill="white"/>
+<text x="15" y="15" font-size="13" text-anchor="start" fill="#111">02 · User flow: Home, pet list and pet profile</text>
+<rect x="0" y="31" width="1154" height="467" fill="white"/>
+<text x="22" y="52" font-size="8" text-anchor="start" fill="#636363">Select a pet to view its details, health history or preventive care.</text>
+<circle cx="105" cy="134" r="34" fill="#37ade5"/>
+<text x="105" y="132" font-size="7.6" text-anchor="middle" fill="white">Home /</text>
+<text x="105" y="142" font-size="7.6" text-anchor="middle" fill="white">profile</text>
+<rect x="274" y="106" width="134" height="56" fill="#ffd151"/>
+<text x="341" y="137" font-size="8" text-anchor="middle" fill="#222">Open My pets</text>
+<path d="M577 99l49 35-49 35-49-35Z" fill="#fcb455"/>
+<text x="577" y="137" font-size="8" text-anchor="middle" fill="#222">Next action?</text>
+<circle cx="813" cy="134" r="34" fill="#37ade5"/>
+<text x="813" y="132" font-size="7.6" text-anchor="middle" fill="white">Add a pet</text>
+<text x="813" y="142" font-size="7.6" text-anchor="middle" fill="white">→ 01</text>
+<rect x="510" y="229" width="134" height="56" fill="#ffd151"/>
+<text x="577" y="260" font-size="8" text-anchor="middle" fill="#222">Pet profile</text>
+<circle cx="105" cy="379" r="34" fill="#37ade5"/>
+<text x="105" y="377" font-size="7.6" text-anchor="middle" fill="white">Edit details</text>
+<text x="105" y="387" font-size="7.6" text-anchor="middle" fill="white">→ 03</text>
+<circle cx="341" cy="379" r="34" fill="#37ade5"/>
+<text x="341" y="377" font-size="7.6" text-anchor="middle" fill="white">Health record</text>
+<text x="341" y="387" font-size="7.6" text-anchor="middle" fill="white">→ 08</text>
+<circle cx="577" cy="379" r="34" fill="#37ade5"/>
+<text x="577" y="377" font-size="7.6" text-anchor="middle" fill="white">Preventive care</text>
+<text x="577" y="387" font-size="7.6" text-anchor="middle" fill="white">→ 10</text>
+<circle cx="813" cy="379" r="34" fill="#37ade5"/>
+<text x="813" y="377" font-size="7.6" text-anchor="middle" fill="white">Visit</text>
+<text x="813" y="387" font-size="7.6" text-anchor="middle" fill="white">→ 06</text>
+<circle cx="1049" cy="379" r="34" fill="#37ade5"/>
+<text x="1049" y="382" font-size="7.6" text-anchor="middle" fill="white">Pet list</text>
+<path d="M139 134H274"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M408 134H528"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M626 134H779"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M577 169V229"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M577 285V300H105V345"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M577 300H813V345"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M577 300V345"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M577 327H341V345"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M586 285V327H1049V345"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<rect x="685.2" y="129" width="31.599999999999998" height="11" fill="white"/>
+<text x="701" y="137" font-size="7" text-anchor="middle" fill="#666">New pet</text>
+<rect x="563.1" y="193" width="27.799999999999997" height="11" fill="white"/>
+<text x="577" y="201" font-size="7" text-anchor="middle" fill="#666">Select</text>
+<rect x="330.9" y="295" width="20.2" height="11" fill="white"/>
+<text x="341" y="303" font-size="7" text-anchor="middle" fill="#666">Edit</text>
+<rect x="670.6" y="295" width="46.8" height="11" fill="white"/>
+<text x="694" y="303" font-size="7" text-anchor="middle" fill="#666">Visit today</text>
+<rect x="530.8" y="309" width="92.39999999999999" height="11" fill="white"/>
+<text x="577" y="317" font-size="7" text-anchor="middle" fill="#666">Vaccines and treatments</text>
+<rect x="431.8" y="322" width="54.4" height="11" fill="white"/>
+<text x="459" y="330" font-size="7" text-anchor="middle" fill="#666">Health record</text>
+<rect x="806.9" y="322" width="20.2" height="11" fill="white"/>
+<text x="817" y="330" font-size="7" text-anchor="middle" fill="#666">Back</text>
+<text x="22" y="465" font-size="8" text-anchor="start" fill="#636363">Adding another pet repeats steps 1–4. Signed-in owners skip registration. This return step is not shown separately in the UI.</text>
+<text x="22" y="483" font-size="8" text-anchor="start" fill="#636363">↑ 00 · App overview</text>
+<text x="0" y="506" font-size="18" text-anchor="start" fill="#888">03 / User flow · Editing and removing a pet</text>
+<rect x="7" y="526" width="314" height="24" fill="white"/>
+<text x="15" y="540" font-size="13" text-anchor="start" fill="#111">03 · User flow: Editing and removing a pet</text>
+<rect x="0" y="556" width="1154" height="468" fill="white"/>
+<text x="22" y="578" font-size="8" text-anchor="start" fill="#636363">From the pet profile, owners can edit details, add health information or remove the profile.</text>
+<circle cx="105" cy="659" r="34" fill="#37ade5"/>
+<text x="105" y="662" font-size="7.6" text-anchor="middle" fill="white">Pet profile</text>
+<rect x="274" y="631" width="134" height="56" fill="#ffd151"/>
+<text x="341" y="657" font-size="8" text-anchor="middle" fill="#222">Edit photo and</text>
+<text x="341" y="667" font-size="8" text-anchor="middle" fill="#222">basic details</text>
+<path d="M577 624l49 35-49 35-49-35Z" fill="#fcb455"/>
+<text x="577" y="662" font-size="8" text-anchor="middle" fill="#222">Action?</text>
+<rect x="746" y="631" width="134" height="56" fill="#ffd151"/>
+<text x="813" y="662" font-size="8" text-anchor="middle" fill="#222">Save changes</text>
+<circle cx="1049" cy="659" r="34" fill="#37ade5"/>
+<text x="1049" y="657" font-size="7.6" text-anchor="middle" fill="white">Details updated</text>
+<text x="1049" y="667" font-size="7.6" text-anchor="middle" fill="white">→ 02</text>
+<rect x="274" y="754" width="134" height="56" fill="#fff3bb"/>
+<text x="341" y="780" font-size="8" text-anchor="middle" fill="#222">Add health details</text>
+<text x="341" y="790" font-size="8" text-anchor="middle" fill="#222">and save</text>
+<rect x="510" y="754" width="134" height="56" fill="#ffd151"/>
+<text x="577" y="785" font-size="8" text-anchor="middle" fill="#222">Confirm removal</text>
+<path d="M813 747l49 35-49 35-49-35Z" fill="#fcb455"/>
+<text x="813" y="785" font-size="8" text-anchor="middle" fill="#222">Remove pet?</text>
+<circle cx="1049" cy="782" r="34" fill="#37ade5"/>
+<text x="1049" y="780" font-size="7.6" text-anchor="middle" fill="white">Pet removed</text>
+<text x="1049" y="790" font-size="7.6" text-anchor="middle" fill="white">→ list</text>
+<circle cx="813" cy="904" r="34" fill="#37ade5"/>
+<text x="813" y="902" font-size="7.6" text-anchor="middle" fill="white">Continue</text>
+<text x="813" y="912" font-size="7.6" text-anchor="middle" fill="white">editing</text>
+<path d="M139 659H274"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M408 659H528"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M626 659H746"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M880 659H1015"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M577 694V754"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M644 782H764"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M862 782H1015"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M813 817V870"  fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M341 687V754" stroke-dasharray="3 3" fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<path d="M341 754V738H1049V693" stroke-dasharray="3 3" fill="none" stroke="#aaa" marker-end="url(#a)"/>
+<rect x="675.9" y="654" width="20.2" height="11" fill="white"/>
+<text x="686" y="662" font-size="7" text-anchor="middle" fill="#666">Save</text>
+<rect x="563.1" y="719" width="27.799999999999997" height="11" fill="white"/>
+<text x="577" y="727" font-size="7" text-anchor="middle" fill="#666">Remove</text>
+<rect x="916.5" y="777" width="43.0" height="11" fill="white"/>
+<text x="938" y="785" font-size="7" text-anchor="middle" fill="#666">Remove pet</text>
+<rect x="799.1" y="839" width="27.799999999999997" height="11" fill="white"/>
+<text x="813" y="847" font-size="7" text-anchor="middle" fill="#666">Cancel</text>
+<rect x="311.9" y="715" width="58.199999999999996" height="11" fill="white"/>
+<text x="341" y="723" font-size="7" text-anchor="middle" fill="#666">Health details</text>
+<rect x="683.9" y="733" width="20.2" height="11" fill="white"/>
+<text x="694" y="741" font-size="7" text-anchor="middle" fill="#666">Save</text>
+<text x="22" y="991" font-size="8" text-anchor="start" fill="#636363">Removal is confirmed in a bottom sheet. The separate health details form appears only in the prototype.</text>
+<text x="22" y="1009" font-size="8" text-anchor="start" fill="#636363">↑ 00 · App overview</text>
+</svg>

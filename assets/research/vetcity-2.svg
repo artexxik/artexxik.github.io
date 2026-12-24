@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="432" viewBox="0 0 1160 432" font-family="Times New Roman, Times, serif">
+<rect x="0" y="0" width="1160" height="432" fill="white" stroke="none" stroke-width=".7"/>
+<rect x="25" y="20" width="268" height="55" fill="#263648" stroke="#d9dce0" stroke-width=".7"/>
+<text x="35" y="54.76" font-size="22" fill="white" font-weight="bold">Situation</text>
+<rect x="293" y="20" width="343" height="55" fill="#263648" stroke="#d9dce0" stroke-width=".7"/>
+<text x="303" y="54.76" font-size="22" fill="white" font-weight="bold">Current approach</text>
+<rect x="636" y="20" width="497" height="55" fill="#263648" stroke="#d9dce0" stroke-width=".7"/>
+<text x="646" y="54.76" font-size="22" fill="white" font-weight="bold">Design challenge</text>
+<rect x="25" y="75" width="268" height="81" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="35" y="122.76" font-size="22" fill="#131d29">Worrying symptoms</text>
+<rect x="293" y="75" width="343" height="81" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="303" y="110.0" font-size="22" fill="#131d29">Maps, phone calls and the nearest</text>
+<text x="303" y="135.52" font-size="22" fill="#131d29">available clinic</text>
+<rect x="636" y="75" width="497" height="81" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="646" y="110.0" font-size="22" fill="#131d29">Help owners find the right care quickly so help isn’t</text>
+<text x="646" y="135.52" font-size="22" fill="#131d29">delayed.</text>
+<rect x="25" y="156" width="268" height="81" fill="#f3f5f8" stroke="#d9dce0" stroke-width=".7"/>
+<text x="35" y="203.76" font-size="22" fill="#131d29">Treatment isn’t working</text>
+<rect x="293" y="156" width="343" height="81" fill="#f3f5f8" stroke="#d9dce0" stroke-width=".7"/>
+<text x="303" y="191.0" font-size="22" fill="#131d29">Advice from friends, breeders and</text>
+<text x="303" y="216.52" font-size="22" fill="#131d29">other owners</text>
+<rect x="636" y="156" width="497" height="81" fill="#f3f5f8" stroke="#d9dce0" stroke-width=".7"/>
+<text x="646" y="191.0" font-size="22" fill="#131d29">Help owners assess a vet’s experience and get a</text>
+<text x="646" y="216.52" font-size="22" fill="#131d29">second opinion.</text>
+<rect x="25" y="237" width="268" height="81" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="35" y="284.76" font-size="22" fill="#131d29">Changing clinics</text>
+<rect x="293" y="237" width="343" height="81" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="303" y="272.0" font-size="22" fill="#131d29">A paper folder and manual transfer</text>
+<text x="303" y="297.52" font-size="22" fill="#131d29">of records</text>
+<rect x="636" y="237" width="497" height="81" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="646" y="272.0" font-size="22" fill="#131d29">Keep the history with the pet and make it easy to</text>
+<text x="646" y="297.52" font-size="22" fill="#131d29">share.</text>
+<rect x="25" y="318" width="268" height="83" fill="#f3f5f8" stroke="#d9dce0" stroke-width=".7"/>
+<text x="35" y="366.76" font-size="22" fill="#131d29">Preventive care is due</text>
+<rect x="293" y="318" width="343" height="83" fill="#f3f5f8" stroke="#d9dce0" stroke-width=".7"/>
+<text x="303" y="366.76" font-size="22" fill="#131d29">Pet health booklet and pet shop app</text>
+<rect x="636" y="318" width="497" height="83" fill="#f3f5f8" stroke="#d9dce0" stroke-width=".7"/>
+<text x="646" y="354.0" font-size="22" fill="#131d29">Show the date, medication and a reminder with a</text>
+<text x="646" y="379.52" font-size="22" fill="#131d29">clear next step.</text>
+</svg>

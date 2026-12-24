@@ -1,0 +1,275 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../../../../">
+  <title>TIR · Artem Cheremenskii</title>
+  <meta name="description" content="TIR is an electric scooter rental app for visitors to Egypt’s tourist destinations.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" sizes="180x180" href="assets/artem.png">
+  <link rel="apple-touch-icon" href="assets/artem.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
+  <link rel="stylesheet" href="assets/vetcity.css">
+  <script defer src="assets/vetcity.js"></script>
+</head>
+<body class="case">
+  <nav class="band back">
+    <div class="frame">
+      <a href="./en/"><img src="assets/media/3L9vvlN1QYrfa3BJbzoa3VE6bHM.svg" width="18" height="18" alt="">Back to home</a>
+    </div>
+  </nav>
+  <main class="band">
+    <article class="frame">
+      <h1>TIR</h1>
+      <p class="lead">TIR is an electric scooter rental app for visitors to Egypt’s tourist destinations.</p>
+      <p>Role</p>
+      <p><strong>Product Designer</strong></p>
+      <p>Product</p>
+      <p><strong>Mobile app</strong></p>
+      <p>Timeline</p>
+      <p><strong>5 months</strong></p>
+      <picture>
+        <source media="(min-width: 810px)" srcset="assets/media/tir-desktop.webp">
+        <img fetchpriority="high" width="2048" height="1152" src="assets/media/tir-cover.webp" alt="TIR scooter selection and reservation">
+      </picture>
+      <h2>Context and challenge</h2>
+      <p>I designed the first ride, from entering a phone number to confirming that the rental has ended and the timer has stopped.</p>
+      <ul>
+      <li>
+      <p>The rider is a visitor who needs to travel 1–5 km in an unfamiliar city.</p>
+      </li>
+      <li>
+      <p>My goal was to shorten the path to a first ride and give riders a way to recover when something goes wrong.</p>
+      </li>
+      </ul>
+      <p class="callout">How can visitors start riding quickly when their usual payment methods may not work abroad?</p>
+      <h2>Research approach</h2>
+      <p><strong>Before designing the screens, I mapped the entire journey and identified where a rider might get stuck.</strong></p>
+      <p class="lead"><strong>My analysis covered the following areas.</strong></p>
+      <ul>
+      <li>
+      <p>The problems visitors encounter with existing rental services</p>
+      </li>
+      <li>
+      <p>Project requirements and pilot constraints</p>
+      </li>
+      <li>
+      <p>A UX audit of 133 screens and interface states in Figma</p>
+      </li>
+      <li>
+      <p>The first ride from registration through finding a scooter, payment, unlocking, riding, parking and confirmation</p>
+      </li>
+      <li>
+      <p>A comparison of the Lime and Bird rental flows</p>
+      </li>
+      </ul>
+      <p>I had no user interviews or post-launch data at this stage. I treated the findings as hypotheses to test with a prototype and during the pilot.</p>
+      <p class="lead"><strong>What a visitor needs to do</strong></p>
+      <ul>
+      <li>
+      <p>Register with an international phone number.</p>
+      </li>
+      <li>
+      <p>Use the service without buying a local SIM card.</p>
+      </li>
+      <li>
+      <p>Find a scooter that is actually available.</p>
+      </li>
+      <li>
+      <p>Understand the price before riding.</p>
+      </li>
+      <li>
+      <p>Know which currency they’ll pay in.</p>
+      </li>
+      <li>
+      <p>Start a ride without risking a duplicate charge.</p>
+      </li>
+      <li>
+      <p>End the rental and get confirmation that billing has stopped.</p>
+      </li>
+      </ul>
+      <h2>Jobs to be done</h2>
+      <p class="callout">“When I need to get to a shop quickly, I want to find a scooter nearby so I don’t have to walk.”</p>
+      <p>After a successful first ride, the priority shifts to repeating the journey quickly using the minutes already on the account. For tourists, I would track repeat rides within 24–72 hours alongside 30-day retention.</p>
+      <img loading="lazy" width="1160" height="409" src="assets/research/tir-1.svg" alt="Jobs to be done">
+      <h2>Competitor analysis</h2>
+      <p>I studied how Lime and Bird guide riders through a trip, especially when the usual sequence breaks down.</p>
+      <p class="lead"><strong>Lime</strong></p>
+      <ul>
+      <li>
+      <p>Riders can scan a QR code or enter a code manually.</p>
+      </li>
+      <li>
+      <p>They can reserve a scooter for ten minutes.</p>
+      </li>
+      <li>
+      <p>The map shows riding zones.</p>
+      </li>
+      <li>
+      <p>Riders can buy a bundle of minutes.</p>
+      </li>
+      </ul>
+      <p class="lead"><strong>Implications for TIR</strong></p>
+      <ul>
+      <li>
+      <p>Keep a backup way to unlock a scooter.</p>
+      </li>
+      <li>
+      <p>Explain the rules for each zone more clearly.</p>
+      </li>
+      <li>
+      <p>Test whether riders need reservations and how reservations affect availability.</p>
+      </li>
+      </ul>
+      <p class="lead"><strong>Bird</strong></p>
+      <ul>
+      <li>
+      <p>Riders can start with a QR code or a manual code.</p>
+      </li>
+      <li>
+      <p>The app explains where parking is allowed.</p>
+      </li>
+      <li>
+      <p>It gives instructions when GPS or connectivity fails.</p>
+      </li>
+      <li>
+      <p>Support can help end a ride manually.</p>
+      </li>
+      </ul>
+      <p class="lead"><strong>Implications for TIR</strong></p>
+      <ul>
+      <li>
+      <p>Show the next step as soon as an error occurs.</p>
+      </li>
+      <li>
+      <p>Let riders continue without starting over.</p>
+      </li>
+      <li>
+      <p>Pause billing while the end of a ride is being verified.</p>
+      </li>
+      </ul>
+      <p class="lead"><strong>Yandex Go</strong></p>
+      <p>Riders can find nearby scooters within the main app and choose between per-minute pricing and bundles. A subscription waives the unlock fee. Rules and insurance details sit alongside the rental options.</p>
+      <p class="lead"><strong>Implications for TIR</strong></p>
+      <p>Open on the map and show how much riding time each bundle provides.</p>
+      <p class="lead"><strong>MTS Urent</strong></p>
+      <p>The app combines a map, QR scanning, manual entry, rate selection, parking zones and a final parking photo.</p>
+      <p class="lead"><strong>Implications for TIR</strong></p>
+      <p>Offer two ways to start and guide riders through parking and confirmation step by step.</p>
+      <p>I kept the map as the first screen after sign-up. I also addressed international phone numbers, price clarity and ways to recover from errors.</p>
+      <p class="lead"><strong>Sources</strong></p>
+      <p><a href="https://help.li.me/hc/en-us/articles/115004745867-Starting-your-ride" target="_blank" rel="noopener">Lime</a></p>
+      <p><a href="https://help.bird.co/hc/en-us/articles/5885339314068-Can-t-end-your-ride-Try-these-quick-fixes" target="_blank" rel="noopener">Bird</a></p>
+      <p><a href="https://go.yandex/ru_ru/lp/rides/scooter" target="_blank" rel="noopener">Yandex Go</a></p>
+      <p><a href="https://support.mts.ru/urent/opisanie-tarifov-na-poezdki/tarifi-na-arendu-elektrosamokatov" target="_blank" rel="noopener">MTS Urent pricing</a></p>
+      <p><a href="https://support.mts.ru/urent/kak-nachat-i-zavershit-poezdku/kak-nachat-poezdku" target="_blank" rel="noopener">Starting and ending a ride with MTS Urent</a></p>
+      <img loading="lazy" width="1160" height="535" src="assets/research/tir-2.svg" alt="Competitor comparison">
+      <h2>From research to design</h2>
+      <p>I translated the research into six design decisions and the screens needed to support them.</p>
+      <p class="callout">1. Get riders to the map quickly</p>
+      <p>A short phone sign-up takes riders straight to the map after they verify a one-time code and see confirmation.</p>
+      <p class="callout">2. Help riders choose before they walk</p>
+      <p>The map, filters, list and parking details let riders check location, distance and range.</p>
+      <p class="callout">3. Make prepaid time easy to understand</p>
+      <p>Riders can buy 5–100 minutes in EGP, USD or RUB and check how much time remains.</p>
+      <p class="callout">4. Provide a backup way to start</p>
+      <p>Riders can scan a QR code or type the scooter number. They can also reserve a scooter free for ten minutes before setting off.</p>
+      <p class="callout">5. Keep ride controls together</p>
+      <p>One screen shows elapsed time, distance, battery, remaining minutes and speed mode, with quick access to the light, lock, pause, help and end-of-ride controls.</p>
+      <p class="callout">6. Confirm the ride has ended</p>
+      <p>The app guides riders through parking, locking the scooter and taking four photos. A separate screen confirms the ride is over.</p>
+      <img loading="lazy" width="1160" height="693" src="assets/research/tir-3.svg" alt="Research methods and design decisions">
+      <h2>The first ride</h2>
+      <h3>Sign-up</h3>
+      <p>Getting to the map quickly matters because nearby scooters are the first thing a new rider wants to see.</p>
+      <p class="callout">Design rationale. Fewer decisions before the map help visitors see sooner whether the service meets their needs.</p>
+      <p><strong>A phone number and a one-time code make sign-up familiar and avoid the need for a password.</strong></p>
+      <p><strong>Riders can request another code, and validation highlights any missing information.</strong></p>
+      <p><strong>A confirmation screen makes it clear that registration succeeded.</strong></p>
+      <img loading="lazy" width="2129" height="1394" src="assets/media/XDXEZSPHBIL6xfCpxgsKHfic.webp" alt="Phone verification">
+      <h3>Map and scooter selection</h3>
+      <p>The map opens first to answer the rider’s most immediate question. Where is the nearest available scooter?</p>
+      <p class="callout">Design rationale. Even when riders can’t start immediately, they should be able to keep their selection.</p>
+      <p>Showing scooters relative to the rider’s location makes walking distance easier to judge.</p>
+      <p><strong>Parking areas appear on the same map so riders can plan where to finish.</strong></p>
+      <p><strong>With a zero balance, the map stays visible and the rider can buy minutes without losing the selected scooter.</strong></p>
+      <img loading="lazy" width="2129" height="1394" src="assets/media/2zoXYwM5tczlUKhli3PSWTAw8.webp" alt="Finding a scooter">
+      <h3>Filters, list view and parking</h3>
+      <p>The map helps riders judge direction. A list makes it easier to compare scooters side by side.</p>
+      <p class="callout">Design rationale. Riders choose a scooter for a particular journey, so the interface needs to support different ways of comparing options.</p>
+      <p>Distance and battery filters hide scooters that won’t work for the planned trip.</p>
+      <p>The list helps people compare specifications quickly when the street layout matters less.</p>
+      <p><strong>Parking details show where riders can end the trip before they set off.</strong></p>
+      <img loading="lazy" width="2129" height="1394" src="assets/media/8xPnmvlyCzfhfS9ePAwzekdGKpM.webp" alt="Filters and parking">
+      <h3>Choosing and unlocking a scooter</h3>
+      <p>Before walking over, riders need to know whether the scooter can take them where they want to go.</p>
+      <p class="callout">Design rationale. A second way to unlock the scooter keeps a technical issue from blocking the trip.</p>
+      <p>Battery level, estimated range and walking distance help riders avoid an unsuitable scooter.</p>
+      <p>Scanning is the quickest option. Manual entry is available if the camera fails or the QR code is damaged.</p>
+      <p>Rules and support are available before the ride so visitors can check local requirements.</p>
+      <img loading="lazy" width="2129" height="1394" src="assets/media/ZjAVJ7JKrrmxCzN032TvDeUv8A.webp" alt="Scanning or entering a scooter number">
+      <h3>Minute bundles and balance</h3>
+      <p>Prepaid minutes remove the need to process a separate international card payment every time someone rides.</p>
+      <p class="callout">Design rationale. Riders choose a payment method when they top up. During a ride, they only need to track the time left.</p>
+      <p>The price is fixed before payment. Riders choose a bundle and a locally available payment method, then receive minutes in their account.</p>
+      <p>Prices in EGP, USD and RUB reduce the need for currency conversion. Once purchased, all bundles work the same way.</p>
+      <p>The balance and top-up history show how much time is available. A warning lets riders know when to add more.</p>
+      <img loading="lazy" width="2129" height="1394" src="assets/media/G4AWkwKi6Ub0sabdYEbKO9i5Mc.webp" alt="Minute bundles and balance">
+      <h3>Reservations</h3>
+      <p>A free reservation holds the scooter while the rider walks to it.</p>
+      <p class="callout">Design rationale. Riders need to know both how long the hold lasts and what happens if they cancel.</p>
+      <p>The app shows the terms before confirmation so riders can review the rate and any extras.</p>
+      <p>A persistent countdown shows whether there’s time to reach the scooter. It turns red as the deadline approaches.</p>
+      <p>Cancellation requires confirmation because it affects the allowance of free reservations.</p>
+      <img loading="lazy" width="2129" height="1394" src="assets/media/c1cCbN9komoyUlQY1IYHVfofw.webp" alt="Reservation countdown">
+      <h3>During the ride</h3>
+      <p>The route, ride details and main controls share a screen to minimise distractions.</p>
+      <p class="callout">Design rationale. Fewer screen changes help riders find what they need with a quick glance.</p>
+      <p>The app shows remaining time instead of a running price because the rider has already paid for the bundle.</p>
+      <p>Essential controls are available without navigating away, including pause and help.</p>
+      <p>Riders can add minutes directly from the ride screen.</p>
+      <img loading="lazy" width="2129" height="1394" src="assets/media/1ewUQixO4mH5q1WZqEvyh0PRrE.webp" alt="Ride controls and warnings">
+      <h3>Changes during a ride</h3>
+      <p>The layout stays consistent across ride states, making changes easier to spot.</p>
+      <p class="callout">Design rationale. Only the information relevant to the new situation changes, so riders don’t have to learn a new layout.</p>
+      <p>With 31 seconds left, the time warning turns red to draw attention to the remaining balance.</p>
+      <p>A paused ride looks distinct and offers one primary action, resuming the ride.</p>
+      <p>Speed modes let riders adjust to their experience and surroundings without changing the rest of the interface.</p>
+      <h3>Parking and ending a ride</h3>
+      <p>At the end of a ride, people need to follow the parking rules and know exactly when the timer stops.</p>
+      <p class="callout">Design rationale. A guided sequence helps riders complete every required step.</p>
+      <p>A confirmation prevents accidental taps from ending a ride early.</p>
+      <p>A checklist breaks parking, locking and photo requirements into manageable steps.</p>
+      <p>Photos document correct parking. A separate confirmation screen makes it clear the rental has ended.</p>
+      <img loading="lazy" width="2129" height="1394" src="assets/media/xXcB3im9NqLspzduc8bNhP3r6MY.webp" alt="Parking and ending a ride">
+      <h3>Menu and profile</h3>
+      <p>The menu keeps account and support tasks separate from the active ride.</p>
+      <p class="callout">Design rationale. The menu brings together tasks that don’t require the map.</p>
+      <p>Balance and history appear near the top because they help riders plan the next trip and check previous ones.</p>
+      <p>Rules and support are easy to reach when a problem occurs.</p>
+      <p>Riders control language, notifications and personal details in their profile. Account deletion requires confirmation to protect ride history.</p>
+      <img loading="lazy" width="2129" height="1394" src="assets/media/voIsORVRtSD1DnV6pQdOX8DpWE.webp" alt="Menu and account settings">
+      <h3>Ride history</h3>
+      <p>After a ride, someone may need to check the route, understand how minutes were used or contact support.</p>
+      <p class="callout">Design rationale. Each trip is a starting point for resolving questions about that particular ride.</p>
+      <p>Grouping rides by date helps people find the right trip quickly.</p>
+      <p>Trip details give riders the context they need to contact support about a specific journey.</p>
+      <p>The insurance policy is available alongside the relevant ride.</p>
+      <img loading="lazy" width="2129" height="1394" src="assets/media/bUdqgSDF0C5rtvTauZKctx68hs.webp" alt="Ride history">
+      <h3>Outcome</h3>
+      <p>The final prototype connects the entire journey, including situations where riders need an alternative way forward.</p>
+      <h3>What I designed</h3>
+      <p>The complete journey from first launch to confirmation that a ride has ended.</p>
+      <p>QR scanning and manual scooter number entry.</p>
+      <p>Prepaid bundles in three currencies, separating payment from time spent riding.</p>
+      <p>Reservations with a countdown, a warning and cancellation.</p>
+      <p>Ride controls for low time, pausing, adding minutes and changing speed modes.</p>
+      <p>A guided finish covering parking, locking, photos and confirmation.</p>
+      <p>Account and support features including profiles, ride history, insurance, FAQs, chat and tutorials.</p>
+      <p class="lead"><strong>Key takeaway. </strong>Riders keep their place and see the next action at each step. Prepaid minutes remove the need for a new card payment on every ride. Critical states, from a zero balance to the final 31 seconds, each have a distinct visual treatment.</p>
+    </article>
+  </main>
+</body>
+</html>

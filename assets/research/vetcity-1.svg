@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="322" viewBox="0 0 1160 322" font-family="Times New Roman, Times, serif">
+<rect x="0" y="0" width="1160" height="322" fill="white" stroke="none" stroke-width=".7"/>
+<rect x="10" y="7" width="570" height="56" fill="#263648" stroke="#d9dce0" stroke-width=".7"/>
+<text x="20" y="42.26" font-size="22" fill="white" font-weight="bold">For pet owners</text>
+<rect x="580" y="7" width="569" height="56" fill="#263648" stroke="#d9dce0" stroke-width=".7"/>
+<text x="590" y="42.26" font-size="22" fill="white" font-weight="bold">Potential benefits for clinics</text>
+<rect x="10" y="63" width="570" height="83" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="20" y="111.76" font-size="22" fill="#131d29">Find the right type of care and see available times.</text>
+<rect x="580" y="63" width="569" height="83" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="590" y="99.0" font-size="22" fill="#131d29">Receive bookings with a named vet and a time, reducing</text>
+<text x="590" y="124.52" font-size="22" fill="#131d29">follow-up calls.</text>
+<rect x="10" y="146" width="570" height="83" fill="#f3f5f8" stroke="#d9dce0" stroke-width=".7"/>
+<text x="20" y="194.76" font-size="22" fill="#131d29">Find records quickly and share them with a new vet.</text>
+<rect x="580" y="146" width="569" height="83" fill="#f3f5f8" stroke="#d9dce0" stroke-width=".7"/>
+<text x="590" y="182.0" font-size="22" fill="#131d29">With the right integrations, see more of the pet’s history</text>
+<text x="590" y="207.52" font-size="22" fill="#131d29">before a visit.</text>
+<rect x="10" y="229" width="570" height="84" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="20" y="265.5" font-size="22" fill="#131d29">Keep up with preventive care and manage bookings</text>
+<text x="20" y="291.02" font-size="22" fill="#131d29">independently.</text>
+<rect x="580" y="229" width="569" height="84" fill="#fff" stroke="#d9dce0" stroke-width=".7"/>
+<text x="590" y="278.26" font-size="22" fill="#131d29">Encourage follow-up visits and free up cancelled slots.</text>
+</svg>

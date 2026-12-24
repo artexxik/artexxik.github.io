@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <base href="../../../../">
+  <title>VetCity · Artem Cheremenskii</title>
+  <meta name="description" content="A mobile app for pet owners">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" sizes="180x180" href="assets/artem.png">
+  <link rel="apple-touch-icon" href="assets/artem.png">
+  <link rel="stylesheet" href="assets/site.css">
+  <script defer src="assets/site.js"></script>
+  <link rel="stylesheet" href="assets/vetcity.css">
+  <script defer src="assets/vetcity.js"></script>
+</head>
+<body class="case">
+  <nav class="band back">
+    <div class="frame">
+      <a href="./en/"><img src="assets/media/3L9vvlN1QYrfa3BJbzoa3VE6bHM.svg" width="18" height="18" alt="">Back to home</a>
+    </div>
+  </nav>
+  <main class="band">
+    <article class="frame">
+      <h1>VetCity</h1>
+      <p class="lead"><em>A mobile app for pet owners</em></p>
+      <p>As the product designer, I mapped out how owners choose a vet, keep track of medical reports and plan preventive care.</p>
+      <img fetchpriority="high" width="1510" height="1142" src="assets/media/juhSMg659UQp57pAFh8xhHSF08.webp" alt="VetCity home screen and pet profile">
+      <h2>The challenge</h2>
+      <p>Before a visit, owners need to find the right vet and gather past test results. Afterwards, they need to keep the treatment plan handy and remember when the next dose is due. For families with several pets, every step needs to make it clear which animal they’re looking after.</p>
+      <p>I made each pet’s profile the starting point for booking visits, managing records and planning care.</p>
+      <img loading="lazy" width="1160" height="322" src="assets/research/vetcity-1.svg" alt="Owner goals and potential benefits for clinics">
+      <h2>Understanding pet owners</h2>
+      <h3>How owners manage care today</h3>
+      <p>I looked at what owners do when they notice symptoms, question a treatment, change clinics or miss a preventive treatment. Switching clinics, for instance, can mean searching through old messages and paper files for test results.</p>
+      <img loading="lazy" width="1160" height="432" src="assets/research/vetcity-2.svg" alt="Four situations pet owners face">
+      <h3>Products I reviewed</h3>
+      <p>I examined pet profiles in Zoozavr, appointment booking and medical records in EMIAS, and conversations and file sharing in ChatGPT.</p>
+      <img loading="lazy" width="1160" height="341" src="assets/research/vetcity-3.svg" alt="ChatGPT, Zoozavr and EMIAS comparison">
+      <p>I matched each problem to a design decision. If an owner is unsure which specialist to see, for example, they can open the assistant, Tima, from the directory and describe the symptoms.</p>
+      <img loading="lazy" width="1160" height="580" src="assets/research/vetcity-4.svg" alt="From observations to interface decisions">
+      <h3>What I would test</h3>
+      <p>My hypothesis is that Tima can help owners choose a specialist faster. I would compare how long people take with and without guidance, and how many complete a booking in each group.</p>
+      <img loading="lazy" width="1160" height="491" src="assets/research/vetcity-5.svg" alt="Hypotheses and how to test them">
+      <h2>App structure</h2>
+      <p>These diagrams show how owners reach the home screen, select a pet and edit its details.</p>
+      <img loading="lazy" width="1160" height="954" src="assets/research/vetcity-6.svg" alt="App map and sign-up flow">
+      <img loading="lazy" width="1160" height="1032" src="assets/research/vetcity-7.svg" alt="Pet profiles and editing flows">
+      <h2>Key user journeys</h2>
+      <h3>Setting up a pet profile</h3>
+      <p>Owners start by choosing the type of animal. I split the questionnaire into four steps. The first two cover basic details, the pet’s living environment and contact with other animals.</p>
+      <img loading="lazy" width="6681" height="4035" src="assets/media/5VyVRRFMsAfZFnDpe9BPkbsQsqY.webp" alt="Pet type and questionnaire">
+      <h3>Finding the right specialist</h3>
+      <p>Owners who know what they need can select a specialty directly. Otherwise, Tima asks follow-up questions and suggests a specialty. Owners can then browse matching vets.</p>
+      <img loading="lazy" width="6681" height="4035" src="assets/media/mT8I9bsrJcPLq5fjZc7hMduiI.webp" alt="Specialist directory and advice from Tima">
+      <h3>Choosing a date and time</h3>
+      <p>I placed the next available dates alongside each vet’s experience and rating. Owners can open the calendar for other dates and select a day to see available times.</p>
+      <img loading="lazy" width="6681" height="4035" src="assets/media/XqA7JVdO3ddfwoDp1hAxL4YwMI.webp" alt="Vet profile and availability">
+      <h3>Rescheduling or cancelling</h3>
+      <p>Each appointment shows the pet, vet, clinic and time. Owners can reschedule if plans change. Before they cancel, I offer another chance to pick a time. Afterwards, they can still rebook.</p>
+      <img loading="lazy" width="6681" height="4035" src="assets/media/d4HvslxI0OOmwZ82dmrGvwPGX1o.webp" alt="Rescheduling and cancellation">
+      <h3>Medical history</h3>
+      <p>In Charles’s health record, the owner can find a visit by date or filter documents. Each visit links to examination notes, test results and the vet’s assessment. The original PDF sits alongside the recommendations.</p>
+      <img loading="lazy" width="6681" height="4035" src="assets/media/9AXwU7QPRMj1MkhoK8RZzEeLvuw.webp" alt="Charles’s visit notes and medical report">
+      <h3>Adding a document</h3>
+      <p>Owners can photograph a report or upload it from their photos or files. If the upload fails, they can retry. Before saving, they check the date, clinic, vet and pet’s name.</p>
+      <img loading="lazy" width="6681" height="4035" src="assets/media/0e5pFjoY9P933uDZZPW2GMCGc.webp" alt="Uploading and reviewing a document">
+      <h3>Preventive care</h3>
+      <p>A countdown shows when each procedure is due. Owners can view parasite treatments and vaccinations separately. For treatments, they can enter and edit the medication, dose and next treatment date.</p>
+      <img loading="lazy" width="6681" height="4035" src="assets/media/KF2ARZSzE4DCliqPstiSkN8iSu0.webp" alt="Preventive care and treatment details">
+      <h3>Tima, the in-app assistant</h3>
+      <p>The chat header identifies the pet. Owners can type a question, record a voice message or attach results from the pet’s record. After a reply, they can continue chatting or browse vets.</p>
+      <img loading="lazy" width="6681" height="4035" src="assets/media/GvwiRlEfVcrI25hD30uMfTr8sQ.webp" alt="Voice messages and files in Tima’s chat">
+      <h3>Profile and support</h3>
+      <p>The profile links to pets, notifications and help. Notifications include appointment and treatment reminders, as well as alerts about new reports. Support is available by chat or phone.</p>
+      <img loading="lazy" width="6681" height="4035" src="assets/media/Im58hfRqH8xFJYHysFAhNG2A4.webp" alt="Profile, reminders and support">
+      <h2>Outcome</h2>
+      <p>I created the app concept, user flows and key screen designs. I also designed for cancelled appointments, failed uploads and empty medical records.</p>
+      <p>In usability tests, I would measure how quickly owners find a particular report and whether they notice when the wrong pet is selected during an upload.</p>
+    </article>
+  </main>
+</body>
+</html>
